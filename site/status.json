@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 06:18",
+ "generated_at": "2026-11-29 07:19",
  "date": "2026-11-29",
  "operators": [
   {
@@ -12,14 +12,17 @@
      "vessel": "JF",
      "port": "福江",
      "time": "7:30",
-     "status": "◯"
+     "status": "◯",
+     "skips": [
+      "奈良尾"
+     ]
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "福江",
      "time": "9:20",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "長崎〜五島",
@@ -40,7 +43,7 @@
      "vessel": "JF",
      "port": "長崎",
      "time": "7:40",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "長崎〜五島",
@@ -68,14 +71,14 @@
      "vessel": "JF",
      "port": "奈良尾",
      "time": "8:05",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "奈良尾",
      "time": "9:55",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "長崎〜五島",
@@ -173,14 +176,14 @@
      "vessel": "高速",
      "port": "有川",
      "time": "10:05",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "有川",
      "time": "15:00",
-     "status": "◯"
+     "status": "△"
     },
     {
      "route": "佐世保〜上五島",
@@ -194,7 +197,7 @@
      "vessel": "高速",
      "port": "小値賀",
      "time": "10:45",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -215,7 +218,7 @@
      "vessel": "高速",
      "port": "宇久平",
      "time": "11:10",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -236,7 +239,7 @@
      "vessel": "高速",
      "port": "佐世保",
      "time": "8:35",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -257,7 +260,7 @@
      "vessel": "高速",
      "port": "佐世保",
      "time": "16:55",
-     "status": "◯"
+     "status": "△"
     },
     {
      "route": "佐世保〜上五島",
@@ -337,7 +340,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-11-29 06:18"
+   "captured_at": "2026-11-29 07:18"
   },
   {
    "operator_id": "goto-sangyo",
