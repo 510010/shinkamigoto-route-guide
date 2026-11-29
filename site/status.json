@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 10:19",
+ "generated_at": "2026-11-29 11:18",
  "date": "2026-11-29",
  "operators": [
   {
@@ -183,7 +183,7 @@
      "vessel": "高速",
      "port": "有川",
      "time": "15:00",
-     "status": "△"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
@@ -260,7 +260,7 @@
      "vessel": "高速",
      "port": "佐世保",
      "time": "16:55",
-     "status": "△"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
@@ -340,7 +340,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-11-29 07:18"
+   "captured_at": "2026-11-29 11:18"
   },
   {
    "operator_id": "goto-sangyo",
