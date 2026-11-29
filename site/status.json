@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 16:18",
+ "generated_at": "2026-11-29 17:19",
  "date": "2026-11-29",
  "operators": [
   {
@@ -344,7 +344,10 @@
   },
   {
    "operator_id": "goto-sangyo",
-   "tomorrow": null,
+   "tomorrow": {
+    "date": "2026-11-30",
+    "plan": "通常運航予定"
+   },
    "ok": true,
    "services": [
     {
@@ -376,7 +379,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-11-29 06:18"
+   "captured_at": "2026-11-29 17:18"
   }
  ]
 }
