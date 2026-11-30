@@ -350,6 +350,7 @@ table.fare-mini td:first-child, table.fare-table td:first-child { text-align: le
 /* 本日の運航状況（事業者カード内の便別表示） */
 .status-body { border-bottom: 1px solid var(--line); padding-bottom: 6px; margin-bottom: 8px; }
 .status-fallback { color: var(--muted); }
+.status-quote { border-left: 3px solid var(--line); padding-left: 8px; margin: 6px 0; white-space: pre-line; }
 .status-cap {
   font-size: .85rem;
   color: var(--muted);

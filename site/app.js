@@ -945,6 +945,30 @@ function statusChipsGrouped(services) {
 // 2026-11-28 追加：事業者が翌日分を先行して出す（五島産業は夕方に翌日の
 // 予定へ切替、九州商船は今日と明日を併記）ため、いつの状況か日付で明示し、
 // 翌日分は「明日の運航予定」として分けて出す。
+// Phase 2（五島旅客船・崎戸商船、2026-12-01 開始）：SmartGOTO「船便」投稿の
+// テキスト表示。五島旅客船は投稿文を短く引用し、崎戸商船は事実のみ
+// （欠航の投稿の有無と投稿時刻）。取得は朝・夕の2回。いつの状況か分かる
+// よう、その取得の日付を見出しに出す（昨日の取得が残る時間帯もあるため）。
+function statusTextHtml(entry) {
+  const t = entry.text || {};
+  let html = '<div class="status-body">' +
+    '<div class="status-date">' + esc(dateLabel(entry.date)) + 'の運航状況</div>';
+  if (t.found) {
+    if (t.quote) html += '<p class="status-quote">' + esc(t.quote) + '</p>';
+    const posted = parseStampLocal(t.posted_at);
+    html += '<p class="small">' +
+      (posted ? (posted.getMonth() + 1) + '月' + posted.getDate() + '日 ' +
+        pad2(posted.getHours()) + ':' + pad2(posted.getMinutes()) + 'の投稿' : '') +
+      '（出典：<a href="' + esc(t.source_url) + '" target="_blank" rel="noopener">' +
+      esc(t.source_label) + '</a>）</p>';
+  } else {
+    const cap = parseStampLocal(entry.captured_at);
+    const when = cap ? '（' + pad2(cap.getHours()) + '時' + pad2(cap.getMinutes()) + '分確認）' : '';
+    html += '<p>' + (entry.operator_id === 'sakito'
+      ? '欠航の投稿はありません' : '本日の運航に関する投稿はありません') + when + '</p>';
+  }
+  return html + '</div>';
+}
 function statusSectionHtml(op) {
   if (!STATUS_LOADED) return '';
   const entry = statusEntryFor(op);
@@ -952,6 +976,7 @@ function statusSectionHtml(op) {
   if (!statusUsable() || !entry.ok) {
     return '<p class="status-fallback">本日の運航状況は確認できません。公式情報でご確認ください。</p>';
   }
+  if (entry.text) return statusTextHtml(entry);
   let html = '<div class="status-body">' +
     '<div class="status-date">' + esc(dateLabel(STATUS_JSON.date)) + 'の運航状況</div>' +
     '<p class="small status-legend">○ 運航　✕ 欠航　△ 未定　抜 抜港（一部の港に寄りません）　○✕ 行き先により異なります</p>' +

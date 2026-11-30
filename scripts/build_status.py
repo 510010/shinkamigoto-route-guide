@@ -193,6 +193,46 @@ def goto_block(today, now):
             "ok": ok, "services": sort_services(services) if ok else []}
 
 
+PHASE2_SOURCE_URL = "https://smart-goto.jp/shinkamigoto/"
+
+
+def phase2_block(operator_id, today, now):
+    """Phase 2（五島旅客船・崎戸商船）：SmartGOTO「船便」投稿のテキスト表示。
+
+    取得は朝・夕の巡回（2026-12-01 決定の取得頻度）が
+    history/phase2_status.json に書き、ここでは status.json へ載せるだけ。
+    鮮度は90分ルールではなく日付で判定する：今日の取得があれば今日として、
+    なければ昨日の取得を日付明示で出し（2026-11-28 の日付明示方針に倣う）、
+    それより古ければ ok=False（フロントは「確認できません」を出す）。
+    表示時刻は取得時刻そのもの（内容確定時刻の繰り越しはしない。取得が
+    朝・夕の2回だけなので、毎時進む問題がないため）。"""
+    yesterday = (now - timedelta(days=1)).strftime("%Y-%m-%d")
+    block = {"operator_id": operator_id, "ok": False, "captured_at": None,
+             "services": [], "fixed_time": True}
+    path = os.path.join(HIST, "phase2_status.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except (ValueError, OSError):
+        return block
+    if data.get("date") not in (today, yesterday):
+        return block
+    op = (data.get("operators") or {}).get(operator_id) or {}
+    block.update({
+        "ok": True,
+        "captured_at": data.get("captured_at"),
+        "date": data["date"],
+        "text": {
+            "found": bool(op.get("found")),
+            "posted_at": op.get("posted_at"),
+            "quote": op.get("quote") or "",
+            "source_url": PHASE2_SOURCE_URL,
+            "source_label": "SmartGOTO 新上五島町版",
+        },
+    })
+    return block
+
+
 def _signature(block):
     """表示内容の署名。内容が変わったかどうかだけを見る（明日の欄を含む）。"""
     payload = json.dumps(
@@ -232,10 +272,15 @@ def _display_times(blocks, today):
 def main():
     now = datetime.now(JST)
     today = now.strftime("%Y-%m-%d")
-    blocks = [kyushu_block(today, now), goto_block(today, now)]
-    _display_times(blocks, today)
+    blocks = [kyushu_block(today, now), goto_block(today, now),
+              phase2_block("ryokakusen", today, now),
+              phase2_block("sakito", today, now)]
+    _display_times([b for b in blocks if not b.get("fixed_time")], today)
     for b in blocks:
-        del b["fetched_at"], b["raw_services"], b["raw_tomorrow"]
+        b.pop("fetched_at", None)
+        b.pop("raw_services", None)
+        b.pop("raw_tomorrow", None)
+        b.pop("fixed_time", None)
     data = {
         "generated_at": now.strftime("%Y-%m-%d %H:%M"),
         "date": today,
