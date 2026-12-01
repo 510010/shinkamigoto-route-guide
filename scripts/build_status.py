@@ -194,6 +194,9 @@ def goto_block(today, now):
 
 
 PHASE2_SOURCE_URL = "https://smart-goto.jp/shinkamigoto/"
+# phase2_status.json のキー → status.json の operator_id（data.json と同じ ID）。
+# 五島旅客船は data.json では goto-ryokakusen（ファイル側は ryokakusen）。
+PHASE2_KEY = {"goto-ryokakusen": "ryokakusen", "sakito": "sakito"}
 
 
 def phase2_block(operator_id, today, now):
@@ -217,7 +220,7 @@ def phase2_block(operator_id, today, now):
         return block
     if data.get("date") not in (today, yesterday):
         return block
-    op = (data.get("operators") or {}).get(operator_id) or {}
+    op = (data.get("operators") or {}).get(PHASE2_KEY[operator_id]) or {}
     block.update({
         "ok": True,
         "captured_at": data.get("captured_at"),
@@ -273,7 +276,7 @@ def main():
     now = datetime.now(JST)
     today = now.strftime("%Y-%m-%d")
     blocks = [kyushu_block(today, now), goto_block(today, now),
-              phase2_block("ryokakusen", today, now),
+              phase2_block("goto-ryokakusen", today, now),
               phase2_block("sakito", today, now)]
     _display_times([b for b in blocks if not b.get("fixed_time")], today)
     for b in blocks:
