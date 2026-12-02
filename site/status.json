@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 17:18",
+ "generated_at": "2026-12-02 17:21",
  "date": "2026-12-02",
  "operators": [
   {
@@ -381,7 +381,7 @@
   {
    "operator_id": "goto-ryokakusen",
    "ok": true,
-   "captured_at": "2026-12-02 07:15",
+   "captured_at": "2026-12-02 17:21",
    "services": [],
    "date": "2026-12-02",
    "text": {
@@ -395,7 +395,7 @@
   {
    "operator_id": "sakito",
    "ok": true,
-   "captured_at": "2026-12-02 07:15",
+   "captured_at": "2026-12-02 17:21",
    "services": [],
    "date": "2026-12-02",
    "text": {
