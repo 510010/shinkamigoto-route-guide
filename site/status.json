@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 06:20",
+ "generated_at": "2026-12-04 07:14",
  "date": "2026-12-04",
  "operators": [
   {
@@ -364,9 +364,9 @@
   {
    "operator_id": "goto-ryokakusen",
    "ok": true,
-   "captured_at": "2026-12-03 17:16",
+   "captured_at": "2026-12-04 07:15",
    "services": [],
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "text": {
     "found": false,
     "posted_at": null,
@@ -378,9 +378,9 @@
   {
    "operator_id": "sakito",
    "ok": true,
-   "captured_at": "2026-12-03 17:16",
+   "captured_at": "2026-12-04 07:15",
    "services": [],
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "text": {
     "found": false,
     "posted_at": null,
