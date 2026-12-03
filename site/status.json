@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 17:19",
+ "generated_at": "2026-12-03 18:18",
  "date": "2026-12-03",
  "operators": [
   {
@@ -227,13 +227,6 @@
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
-     "port": "宇久平",
-     "time": "17:20",
-     "status": "◯"
-    },
-    {
-     "route": "佐世保〜上五島",
-     "vessel": "高速",
      "port": "佐世保",
      "time": "8:35",
      "status": "◯"
@@ -243,13 +236,6 @@
      "vessel": "高速",
      "port": "佐世保",
      "time": "12:05",
-     "status": "◯"
-    },
-    {
-     "route": "佐世保〜上五島",
-     "vessel": "高速",
-     "port": "佐世保",
-     "time": "15:50",
      "status": "◯"
     },
     {
@@ -337,7 +323,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-03 06:18"
+   "captured_at": "2026-12-03 18:18"
   },
   {
    "operator_id": "goto-sangyo",
