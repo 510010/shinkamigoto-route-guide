@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 17:22",
+ "generated_at": "2026-12-04 18:18",
  "date": "2026-12-04",
  "operators": [
   {
@@ -185,8 +185,15 @@
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
-     "port": "小値賀",
-     "time": "7:00",
+     "port": "佐世保",
+     "time": "8:35",
+     "status": "◯"
+    },
+    {
+     "route": "佐世保〜上五島",
+     "vessel": "高速",
+     "port": "佐世保",
+     "time": "16:55",
      "status": "◯"
     },
     {
@@ -199,50 +206,8 @@
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
-     "port": "小値賀",
-     "time": "13:45",
-     "status": "◯"
-    },
-    {
-     "route": "佐世保〜上五島",
-     "vessel": "高速",
-     "port": "宇久平",
-     "time": "7:25",
-     "status": "◯"
-    },
-    {
-     "route": "佐世保〜上五島",
-     "vessel": "高速",
      "port": "宇久平",
      "time": "11:10",
-     "status": "◯"
-    },
-    {
-     "route": "佐世保〜上五島",
-     "vessel": "高速",
-     "port": "宇久平",
-     "time": "14:10",
-     "status": "◯"
-    },
-    {
-     "route": "佐世保〜上五島",
-     "vessel": "高速",
-     "port": "佐世保",
-     "time": "8:35",
-     "status": "◯"
-    },
-    {
-     "route": "佐世保〜上五島",
-     "vessel": "高速",
-     "port": "佐世保",
-     "time": "12:05",
-     "status": "◯"
-    },
-    {
-     "route": "佐世保〜上五島",
-     "vessel": "高速",
-     "port": "佐世保",
-     "time": "16:55",
      "status": "◯"
     },
     {
@@ -323,7 +288,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-04 06:19"
+   "captured_at": "2026-12-04 18:18"
   },
   {
    "operator_id": "goto-sangyo",
