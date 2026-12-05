@@ -1,1 +1,16 @@
-{"date": "2026-12-05", "captured_at": "2026-12-05 07:19", "operators": {"ryokakusen": {"found": true, "posted_at": "2026-12-05 06:12", "quote": "【欠航のお知らせ】12月5日は海上時化予報の為、TAIYO 全便欠航とさせていただきます。OCEANは通常運航予定です。"}, "sakito": {"found": false, "posted_at": null, "quote": ""}}}
+{
+  "date": "2026-12-05",
+  "captured_at": "2026-12-05 17:13",
+  "operators": {
+    "ryokakusen": {
+      "found": true,
+      "posted_at": "2026-12-05 06:12",
+      "quote": "【欠航のお知らせ】12月5日は海上時化予報の為、TAIYO 全便欠航とさせていただきます。OCEANは通常運航予定です。"
+    },
+    "sakito": {
+      "found": true,
+      "posted_at": "2026-12-05 09:57",
+      "quote": "12月5日(土)復便の運航につきまして 佐世保13：30発は崎戸、江島、平島までの運航になります。友住港内時化の為、寄港できません。"
+    }
+  }
+}
