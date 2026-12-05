@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05 21:18",
- "date": "2026-12-05",
+ "generated_at": "2026-12-06 06:18",
+ "date": "2026-12-06",
  "operators": [
   {
    "operator_id": "kyushu",
@@ -166,14 +166,14 @@
      "vessel": "高速",
      "port": "有川",
      "time": "6:55",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "有川",
      "time": "10:05",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -187,7 +187,7 @@
      "vessel": "高速",
      "port": "佐世保",
      "time": "8:35",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -288,14 +288,11 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-05 15:18"
+   "captured_at": "2026-12-06 06:18"
   },
   {
    "operator_id": "goto-sangyo",
-   "tomorrow": {
-    "date": "2026-12-06",
-    "plan": "通常運航予定"
-   },
+   "tomorrow": null,
    "ok": true,
    "services": [
     {
@@ -327,7 +324,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-05 17:10"
+   "captured_at": "2026-12-06 06:18"
   },
   {
    "operator_id": "goto-ryokakusen",
