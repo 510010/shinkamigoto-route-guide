@@ -38,22 +38,74 @@ GOTO_HEADER = ["date", "port", "time", "status", "note", "reason"]
 GOTO_MOKO_FROM = "2026-11-06"
 
 
-def dock_windows():
-    """data/exceptions.csv から九州商船のドック期間（佐世保航路）を返す。"""
-    path = os.path.join(BASE, "data", "exceptions.csv")
-    wins = []
-    if os.path.exists(path):
-        with open(path, newline="", encoding="utf-8") as f:
-            for row in csv.DictReader(f):
-                if row["scope"].startswith("kyushu-") and "ドック" in row["note"]:
-                    wins.append((row["date_from"], row["date_to"]))
-    return wins
+def _load_data_csv(name):
+    path = os.path.join(BASE, "data", name)
+    if not os.path.exists(path):
+        return []
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
 
 
-def kyushu_reason(row, wins):
+def dock_service_keys():
+    """ドック休航の便のキー集合を日付ごとに返す関数を作る。
+
+    旧方式は「佐世保〜上五島 × ドック期間」という期間判定だったため、
+    ドック期間中に運航している別船の当日欠航まで「ドック・整備」に
+    寄せてしまった（2026-12-05 フェリー小値賀19:45便、2026-12-06
+    シークイーン午前便5件。いずれも当日判断の天候欠航）。
+    便単位で判定する：ドック休航の例外（kind=suspended かつ備考に
+    「ドック」を含む）の対象 trip（trip / trip_prefix）の発時刻のうち、
+    その日付に有効なダイヤパターンのものだけをドック休航の便とする。
+    戻り値: date_str -> {(route, vessel, port, time)} を返す関数。
+    """
+    ports = {r["port_id"]: r["name"] for r in _load_data_csv("ports.csv")}
+    routes = {r["route_id"]: (r["name"], VESSELS.get(r["vessel_type"], ""))
+              for r in _load_data_csv("routes.csv")}
+    patterns = {r["pattern_id"]: (r["valid_from"], r["valid_to"])
+                for r in _load_data_csv("service_patterns.csv")}
+    trips = {r["trip_id"]: (r["route_id"], r["pattern_id"])
+             for r in _load_data_csv("trips.csv")}
+    stops = {}
+    for r in _load_data_csv("stop_times.csv"):
+        if r["departure"]:
+            stops.setdefault(r["trip_id"], []).append(
+                (r["port_id"], r["departure"]))
+    dock_exc = [r for r in _load_data_csv("exceptions.csv")
+                if r["kind"] == "suspended" and "ドック" in r["note"]
+                and r["scope_type"] in ("trip", "trip_prefix")]
+    cache = {}
+
+    def keys_for(date_str):
+        if date_str in cache:
+            return cache[date_str]
+        keys = set()
+        for exc in dock_exc:
+            if not (exc["date_from"] <= date_str <= exc["date_to"]):
+                continue
+            for tid, (route_id, pat) in trips.items():
+                if exc["scope_type"] == "trip" and tid != exc["scope"]:
+                    continue
+                if exc["scope_type"] == "trip_prefix" \
+                        and not tid.startswith(exc["scope"]):
+                    continue
+                pf, pt = patterns.get(pat, ("", ""))
+                if not (pf <= date_str <= pt):
+                    continue
+                route_name, vclass = routes.get(route_id, ("", ""))
+                for port_id, dep in stops.get(tid, []):
+                    hh, mm = dep.split(":")
+                    keys.add((route_name, vclass, ports.get(port_id, ""),
+                              f"{int(hh)}:{mm}"))
+        cache[date_str] = keys
+        return keys
+
+    return keys_for
+
+
+def kyushu_reason(row, dock_keys):
     if row[5] != "✕":
         return ""
-    if row[1] == "佐世保〜上五島" and any(a <= row[0] <= b for a, b in wins):
+    if (row[1], row[2], row[3], row[4]) in dock_keys(row[0]):
         return "ドック・整備"
     return "天候"
 
@@ -373,7 +425,7 @@ def read_store(path, header):
 
 def main():
     now = datetime.now(JST)
-    wins = dock_windows()
+    dock_keys = dock_service_keys()
     # 蓄積済みを先に読み、リセット検知（欠航の巻き戻し）に使う
     store = {}
     if os.path.exists(KYUSHU_CSV):
@@ -385,7 +437,7 @@ def main():
     html = fetch("https://kyusho.co.jp/status")
     rows, warnings = parse_kyushu(html, now, stored_status)
     for r in rows:
-        r.insert(6, kyushu_reason(r, wins))
+        r.insert(6, kyushu_reason(r, dock_keys))
     # upsert + ステータス変化ログ
     changes = []
     for r in rows:
