@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06 21:18",
- "date": "2026-12-06",
+ "generated_at": "2026-12-07 06:18",
+ "date": "2026-12-07",
  "operators": [
   {
    "operator_id": "kyushu",
@@ -19,52 +19,49 @@
      "vessel": "JF",
      "port": "福江",
      "time": "9:20",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "福江",
      "time": "13:10",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "福江",
      "time": "15:35",
-     "status": "◯",
-     "skips": [
-      "奈良尾"
-     ]
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "長崎",
      "time": "7:40",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "長崎",
      "time": "11:30",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "長崎",
      "time": "13:55",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "長崎",
      "time": "15:25",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
@@ -78,21 +75,21 @@
      "vessel": "JF",
      "port": "奈良尾",
      "time": "9:55",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "奈良尾",
      "time": "16:10",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "奈良尾",
      "time": "16:40",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
@@ -169,14 +166,14 @@
      "vessel": "高速",
      "port": "有川",
      "time": "6:55",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "有川",
      "time": "10:05",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
@@ -190,7 +187,7 @@
      "vessel": "高速",
      "port": "佐世保",
      "time": "8:35",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
@@ -204,14 +201,14 @@
      "vessel": "高速",
      "port": "小値賀",
      "time": "10:45",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "宇久平",
      "time": "11:10",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
@@ -291,14 +288,11 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-06 15:15"
+   "captured_at": "2026-12-07 06:18"
   },
   {
    "operator_id": "goto-sangyo",
-   "tomorrow": {
-    "date": "2026-12-07",
-    "plan": "通常運航予定"
-   },
+   "tomorrow": null,
    "ok": true,
    "services": [
     {
@@ -330,7 +324,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-06 17:18"
+   "captured_at": "2026-12-07 06:18"
   },
   {
    "operator_id": "goto-ryokakusen",
