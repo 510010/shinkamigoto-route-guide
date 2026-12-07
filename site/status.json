@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 06:18",
+ "generated_at": "2026-12-08 07:14",
  "date": "2026-12-08",
  "operators": [
   {
@@ -329,9 +329,9 @@
   {
    "operator_id": "goto-ryokakusen",
    "ok": true,
-   "captured_at": "2026-12-07 17:18",
+   "captured_at": "2026-12-08 07:13",
    "services": [],
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "text": {
     "found": false,
     "posted_at": null,
@@ -343,13 +343,13 @@
   {
    "operator_id": "sakito",
    "ok": true,
-   "captured_at": "2026-12-07 17:18",
+   "captured_at": "2026-12-08 07:13",
    "services": [],
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "text": {
-    "found": true,
-    "posted_at": "2026-12-07 14:19",
-    "quote": "12/7(月)\n復便・佐世保発は欠航いたします。",
+    "found": false,
+    "posted_at": null,
+    "quote": "",
     "source_url": "https://smart-goto.jp/shinkamigoto/",
     "source_label": "SmartGOTO 新上五島町版"
    }
