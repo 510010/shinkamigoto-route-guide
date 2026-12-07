@@ -1,6 +1,6 @@
 {
-  "captured_at": "2026-12-07 07:18",
   "date": "2026-12-07",
+  "captured_at": "2026-12-07 17:18",
   "operators": {
     "ryokakusen": {
       "found": false,
@@ -8,9 +8,9 @@
       "quote": ""
     },
     "sakito": {
-      "found": false,
-      "posted_at": null,
-      "quote": ""
+      "found": true,
+      "posted_at": "2026-12-07 14:19",
+      "quote": "12/7(月)\n復便・佐世保発は欠航いたします。"
     }
   }
 }
