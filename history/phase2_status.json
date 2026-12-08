@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "captured_at": "2026-12-08 07:13",
+  "captured_at": "2026-12-08 17:20",
   "operators": {
     "ryokakusen": {
       "found": false,
@@ -8,9 +8,9 @@
       "quote": ""
     },
     "sakito": {
-      "found": false,
-      "posted_at": null,
-      "quote": ""
+      "found": true,
+      "posted_at": "2026-12-08 11:37",
+      "quote": "12/8(火)復便・佐世保13：30発、友住行きは通常運航致します。"
     }
   }
 }
