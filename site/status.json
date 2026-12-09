@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09 16:18",
+ "generated_at": "2026-12-09 17:18",
  "date": "2026-12-09",
  "operators": [
   {
@@ -296,7 +296,10 @@
   },
   {
    "operator_id": "goto-sangyo",
-   "tomorrow": null,
+   "tomorrow": {
+    "date": "2026-12-10",
+    "plan": "通常運航予定"
+   },
    "ok": true,
    "services": [
     {
@@ -328,7 +331,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-09 06:18"
+   "captured_at": "2026-12-09 17:18"
   },
   {
    "operator_id": "goto-ryokakusen",
