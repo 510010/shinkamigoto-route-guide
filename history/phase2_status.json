@@ -1,16 +1,1 @@
-{
-  "date": "2026-12-09",
-  "captured_at": "2026-12-09 07:12",
-  "operators": {
-    "ryokakusen": {
-      "found": false,
-      "posted_at": null,
-      "quote": ""
-    },
-    "sakito": {
-      "found": false,
-      "posted_at": null,
-      "quote": ""
-    }
-  }
-}
+{"captured_at":"2026-12-09 17:19","date":"2026-12-09","operators":{"ryokakusen":{"found":false,"posted_at":null,"quote":""},"sakito":{"found":true,"posted_at":"2026-12-09 08:13","quote":"12/9（水）佐世保13：30発は平島までの予定で運航いたします。友住港内時化のため、寄港できない可能性が有ります。ご了承のほどお願いします。"}}}
