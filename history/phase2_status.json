@@ -1,1 +1,16 @@
-{"date": "2026-12-13", "captured_at": "2026-12-13 17:18", "operators": {"ryokakusen": {"found": false, "posted_at": null, "quote": ""}, "sakito": {"found": false, "posted_at": null, "quote": ""}}}
+{
+  "date": "2026-12-14",
+  "captured_at": "2026-12-14 07:17",
+  "operators": {
+    "ryokakusen": {
+      "found": false,
+      "posted_at": null,
+      "quote": ""
+    },
+    "sakito": {
+      "found": true,
+      "posted_at": "2026-12-14 05:46",
+      "quote": "12月14日\n友住港始発便は海上時化の為欠航致します。\n尚、平島港～佐世保行きの運航予定になります。\nその他便は友住港内時化のため、寄港できない可能性が有ります。"
+    }
+  }
+}
