@@ -1,16 +1,16 @@
 {
   "date": "2026-12-15",
-  "captured_at": "2026-12-15 07:17",
+  "captured_at": "2026-12-15 07:29",
   "operators": {
     "ryokakusen": {
-      "found": false,
-      "posted_at": null,
-      "quote": ""
+      "found": true,
+      "posted_at": "2026-12-14 15:38",
+      "quote": "【12/15の高速船の運航につきまして】12月15日（火）は海上の時化が見込まれるため、高速船TAIYOは始発より全便欠航いたします。"
     },
     "sakito": {
-      "found": false,
-      "posted_at": null,
-      "quote": ""
+      "found": true,
+      "posted_at": "2026-12-14 09:46",
+      "quote": "12/15(火) 往便・友住発も欠航いたします。復便・佐世保発につきましては当日判断をいたします。"
     }
   }
 }
