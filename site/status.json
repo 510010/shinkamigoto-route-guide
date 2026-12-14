@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 09:22",
+ "generated_at": "2026-12-14 10:18",
  "date": "2026-12-14",
  "operators": [
   {
@@ -268,7 +268,7 @@
      "vessel": "Fe",
      "port": "佐世保",
      "time": "13:45",
-     "status": "△"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -289,10 +289,10 @@
      "vessel": "Fe",
      "port": "有川",
      "time": "16:35",
-     "status": "△"
+     "status": "✕"
     }
    ],
-   "captured_at": "2026-12-14 09:22"
+   "captured_at": "2026-12-14 10:18"
   },
   {
    "operator_id": "goto-sangyo",
