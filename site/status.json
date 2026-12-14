@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 09:18",
+ "generated_at": "2026-12-14 09:22",
  "date": "2026-12-14",
  "operators": [
   {
@@ -220,6 +220,17 @@
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
+     "port": "宇久平",
+     "time": "13:15",
+     "status": "◯",
+     "dest": {
+      "小値賀": "◯",
+      "佐世保": "✕"
+     }
+    },
+    {
+     "route": "佐世保〜上五島",
+     "vessel": "Fe",
      "port": "小値賀",
      "time": "7:45",
      "status": "◯"
@@ -281,7 +292,7 @@
      "status": "△"
     }
    ],
-   "captured_at": "2026-12-14 09:18"
+   "captured_at": "2026-12-14 09:22"
   },
   {
    "operator_id": "goto-sangyo",

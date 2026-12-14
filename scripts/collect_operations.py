@@ -225,10 +225,30 @@ def parse_kyushu(html, now, stored_status=None):
                             if name:
                                 pairs.append(
                                     ("奈留" if name == "奈留島" else name, st))
+                    um = re.search(
+                        r"(.+?)まで運航\s*[（(](.+?)行([○〇✕△×])[）)]",
+                        td_text)
                     if len(pairs) >= 2:
                         # 行き先別表記（例「長崎行き✕　奈留・奈良尾行き〇」、
                         # 2026-11-28 追加）。便自体の状態は代表値にし、
                         # 行き先ごとの状態は dest_status に残す。
+                        dest = "・".join(f"{n}:{s}" for n, s in pairs)
+                        sts = {s for _, s in pairs}
+                        status = "◯" if "◯" in sts else (
+                            "✕" if sts == {"✕"} else "△")
+                    elif um:
+                        # 「小値賀港まで運航(佐世保行×)」型（2026-12-14 初出）。
+                        # ○○港までは運航し、××行きは欠航という行き先別
+                        # 表記として dest_status に残す。便自体の状態は
+                        # 代表値（運航する行き先があれば◯）。
+                        def _pname(s):
+                            s = s.strip().rstrip("港")
+                            return "奈留" if s == "奈留島" else s
+                        sym = um.group(3)
+                        st = "◯" if sym in "○〇" else (
+                            "✕" if sym in "✕×" else "△")
+                        pairs = [(_pname(um.group(1)), "◯"),
+                                 (_pname(um.group(2)), st)]
                         dest = "・".join(f"{n}:{s}" for n, s in pairs)
                         sts = {s for _, s in pairs}
                         status = "◯" if "◯" in sts else (
