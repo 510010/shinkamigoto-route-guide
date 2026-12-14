@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15 07:17",
+ "generated_at": "2026-12-15 07:18",
  "date": "2026-12-15",
  "operators": [
   {
@@ -12,14 +12,20 @@
      "vessel": "JF",
      "port": "福江",
      "time": "7:30",
-     "status": "◯"
+     "status": "◯",
+     "skips": [
+      "奈良尾"
+     ]
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "福江",
      "time": "9:20",
-     "status": "◯"
+     "status": "◯",
+     "skips": [
+      "奈良尾"
+     ]
     },
     {
      "route": "長崎〜五島",
@@ -40,7 +46,10 @@
      "vessel": "JF",
      "port": "長崎",
      "time": "7:40",
-     "status": "◯"
+     "status": "◯",
+     "skips": [
+      "奈良尾"
+     ]
     },
     {
      "route": "長崎〜五島",
@@ -68,14 +77,14 @@
      "vessel": "JF",
      "port": "奈良尾",
      "time": "8:05",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "奈良尾",
      "time": "9:55",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "長崎〜五島",
@@ -288,7 +297,7 @@
      "status": "△"
     }
    ],
-   "captured_at": "2026-12-15 06:19"
+   "captured_at": "2026-12-15 07:18"
   },
   {
    "operator_id": "goto-sangyo",
