@@ -94,6 +94,22 @@ goto-ryokakusen-taiyo-3-p1,ryokakusen-taiyo,goto-ryokakusen-normal-1,TAIYO,奈�
 goto-ryokakusen-taiyo-4-p1,ryokakusen-taiyo,goto-ryokakusen-normal-1,TAIYO,福江→土井浦,奈留に寄港しない便
 goto-ryokakusen-taiyo-5-p1,ryokakusen-taiyo,goto-ryokakusen-normal-1,TAIYO,土井浦→福江,別名: 土井ノ浦
 goto-ryokakusen-taiyo-6-p1,ryokakusen-taiyo,goto-ryokakusen-normal-1,TAIYO,福江→若松,https://goto-ryokyakusen.com/guide/
+goto-ryokakusen-ocean-1-p2,ryokakusen-ocean,goto-ryokakusen-normal-2,OCEAN,奈留→福江,年末特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-2-p2,ryokakusen-ocean,goto-ryokakusen-normal-2,OCEAN,福江→若松,年末特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-3-p2,ryokakusen-ocean,goto-ryokakusen-normal-2,OCEAN,若松→福江,年末特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-4-p2,ryokakusen-ocean,goto-ryokakusen-normal-2,OCEAN,福江→奈留,年末特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-5-p2,ryokakusen-ocean,goto-ryokakusen-normal-2,OCEAN,奈留→福江,年末特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-1-p3,ryokakusen-ocean,goto-ryokakusen-normal-3,OCEAN,福江→奈留,年始特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-2-p3,ryokakusen-ocean,goto-ryokakusen-normal-3,OCEAN,奈留→福江,年始特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-3-p3,ryokakusen-ocean,goto-ryokakusen-normal-3,OCEAN,福江→若松,年始特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-4-p3,ryokakusen-ocean,goto-ryokakusen-normal-3,OCEAN,若松→福江,年始特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-5-p3,ryokakusen-ocean,goto-ryokakusen-normal-3,OCEAN,福江→奈留,年始特別ダイヤ（若松港寄港は1回／日）
+goto-ryokakusen-ocean-1-p4,ryokakusen-ocean,goto-ryokakusen-normal-4,OCEAN,奈留→福江,OCEANドック期間中は代船「プローバー5」「オーシャンライナー8」の小型船舶2隻で運航（車輛航送不可・バリアフリー非対応）
+goto-ryokakusen-ocean-2-p4,ryokakusen-ocean,goto-ryokakusen-normal-4,OCEAN,福江→若松,OCEANドック期間中は代船「プローバー5」「オーシャンライナー8」の小型船舶2隻で運航（車輛航送不可・バリアフリー非対応）
+goto-ryokakusen-ocean-3-p4,ryokakusen-ocean,goto-ryokakusen-normal-4,OCEAN,若松→福江,OCEANドック期間中は代船「プローバー5」「オーシャンライナー8」の小型船舶2隻で運航（車輛航送不可・バリアフリー非対応）
+goto-ryokakusen-ocean-4-p4,ryokakusen-ocean,goto-ryokakusen-normal-4,OCEAN,福江→若松,OCEANドック期間中は代船「プローバー5」「オーシャンライナー8」の小型船舶2隻で運航（車輛航送不可・バリアフリー非対応）
+goto-ryokakusen-ocean-5-p4,ryokakusen-ocean,goto-ryokakusen-normal-4,OCEAN,若松→福江,OCEANドック期間中は代船「プローバー5」「オーシャンライナー8」の小型船舶2隻で運航（車輛航送不可・バリアフリー非対応）
+goto-ryokakusen-ocean-6-p4,ryokakusen-ocean,goto-ryokakusen-normal-4,OCEAN,福江→奈留,OCEANドック期間中は代船「プローバー5」「オーシャンライナー8」の小型船舶2隻で運航（車輛航送不可・バリアフリー非対応）
 sakito-1-p1,sakito-tomosumi-sasebo,sakito-4-1-9-30-1,みしま,往路（友住→佐世保）,1月1日は全便運休。夏期・冬期とも毎年同期間で繰り返すダイヤ（西海市時刻表PDF 令和7年10月版で確認、佐世保旅客船協会ページとも一致）
 sakito-1-p1-2,sakito-tomosumi-sasebo,sakito-4-1-9-30-1,みしま,復路（佐世保→友住）,1月1日は全便運休。夏期・冬期とも毎年同期間で繰り返すダイヤ（西海市時刻表PDF 令和7年10月版で確認、佐世保旅客船協会ページとも一致）
 sakito-1-p2,sakito-tomosumi-sasebo,sakito-10-1-3-31-2,みしま,往路（友住→佐世保）,1月1日は全便運休。夏期・冬期とも毎年同期間で繰り返すダイヤ（西海市時刻表PDF 令和7年10月版で確認、佐世保旅客船協会ページとも一致）
