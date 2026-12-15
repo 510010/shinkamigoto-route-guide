@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15 21:19",
- "date": "2026-12-15",
+ "generated_at": "2026-12-16 06:19",
+ "date": "2026-12-16",
  "operators": [
   {
    "operator_id": "kyushu",
@@ -12,20 +12,14 @@
      "vessel": "JF",
      "port": "福江",
      "time": "7:30",
-     "status": "◯",
-     "skips": [
-      "奈良尾"
-     ]
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "福江",
      "time": "9:20",
-     "status": "◯",
-     "skips": [
-      "奈良尾"
-     ]
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
@@ -46,10 +40,7 @@
      "vessel": "JF",
      "port": "長崎",
      "time": "7:40",
-     "status": "◯",
-     "skips": [
-      "奈良尾"
-     ]
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
@@ -77,14 +68,14 @@
      "vessel": "JF",
      "port": "奈良尾",
      "time": "8:05",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
      "vessel": "JF",
      "port": "奈良尾",
      "time": "9:55",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
@@ -175,136 +166,133 @@
      "vessel": "高速",
      "port": "有川",
      "time": "6:55",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "有川",
      "time": "10:05",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "有川",
      "time": "15:00",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "佐世保",
      "time": "8:35",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "佐世保",
      "time": "16:55",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "小値賀",
      "time": "10:45",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "宇久平",
      "time": "11:10",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "宇久平",
      "time": "7:00",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "宇久平",
      "time": "13:15",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "小値賀",
      "time": "7:45",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "小値賀",
      "time": "14:05",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "小値賀",
      "time": "19:45",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "佐世保",
      "time": "8:00",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "佐世保",
      "time": "10:40",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "佐世保",
      "time": "13:45",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "佐世保",
      "time": "17:05",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "有川",
      "time": "10:50",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "Fe",
      "port": "有川",
      "time": "16:35",
-     "status": "✕"
+     "status": "◯"
     }
    ],
-   "captured_at": "2026-12-15 11:18"
+   "captured_at": "2026-12-16 06:18"
   },
   {
    "operator_id": "goto-sangyo",
-   "tomorrow": {
-    "date": "2026-12-16",
-    "plan": "通常運航予定"
-   },
+   "tomorrow": null,
    "ok": true,
    "services": [
     {
@@ -336,7 +324,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-15 17:18"
+   "captured_at": "2026-12-16 06:19"
   },
   {
    "operator_id": "goto-ryokakusen",
