@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 16:18",
+ "generated_at": "2026-12-21 17:16",
  "date": "2026-12-21",
  "operators": [
   {
@@ -341,7 +341,10 @@
   },
   {
    "operator_id": "goto-sangyo",
-   "tomorrow": null,
+   "tomorrow": {
+    "date": "2026-12-22",
+    "plan": "通常運航予定"
+   },
    "ok": true,
    "services": [
     {
@@ -373,12 +376,12 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-21 09:18"
+   "captured_at": "2026-12-21 17:10"
   },
   {
    "operator_id": "goto-ryokakusen",
    "ok": true,
-   "captured_at": "2026-12-21 07:17",
+   "captured_at": "2026-12-21 17:16",
    "services": [],
    "date": "2026-12-21",
    "text": {
@@ -392,7 +395,7 @@
   {
    "operator_id": "sakito",
    "ok": true,
-   "captured_at": "2026-12-21 07:17",
+   "captured_at": "2026-12-21 17:16",
    "services": [],
    "date": "2026-12-21",
    "text": {
