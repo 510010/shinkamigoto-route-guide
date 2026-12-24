@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24 21:18",
- "date": "2026-12-24",
+ "generated_at": "2026-12-25 06:18",
+ "date": "2026-12-25",
  "operators": [
   {
    "operator_id": "kyushu",
@@ -337,14 +337,11 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-24 06:18"
+   "captured_at": "2026-12-25 06:18"
   },
   {
    "operator_id": "goto-sangyo",
-   "tomorrow": {
-    "date": "2026-12-25",
-    "plan": "通常運航予定"
-   },
+   "tomorrow": null,
    "ok": true,
    "services": [
     {
@@ -376,7 +373,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-24 17:10"
+   "captured_at": "2026-12-25 06:18"
   },
   {
    "operator_id": "goto-ryokakusen",
