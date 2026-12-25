@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 08:18",
+ "generated_at": "2026-12-25 09:18",
  "date": "2026-12-25",
  "operators": [
   {
@@ -201,7 +201,7 @@
      "vessel": "高速",
      "port": "小値賀",
      "time": "13:45",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -222,14 +222,14 @@
      "vessel": "高速",
      "port": "宇久平",
      "time": "14:10",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "宇久平",
      "time": "17:20",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -243,14 +243,14 @@
      "vessel": "高速",
      "port": "佐世保",
      "time": "12:05",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
      "vessel": "高速",
      "port": "佐世保",
      "time": "15:50",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -337,7 +337,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-25 08:18"
+   "captured_at": "2026-12-25 09:18"
   },
   {
    "operator_id": "goto-sangyo",
@@ -356,7 +356,7 @@
      "vessel": "",
      "port": "鯛ノ浦",
      "time": "13:30",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "鯛ノ浦〜長崎",
@@ -370,10 +370,10 @@
      "vessel": "",
      "port": "長崎",
      "time": "16:00",
-     "status": "◯"
+     "status": "✕"
     }
    ],
-   "captured_at": "2026-12-25 06:18"
+   "captured_at": "2026-12-25 09:18"
   },
   {
    "operator_id": "goto-ryokakusen",
