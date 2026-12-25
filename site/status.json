@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 19:18",
+ "generated_at": "2026-12-25 19:37",
  "date": "2026-12-25",
  "operators": [
   {
@@ -717,7 +717,7 @@
      "vessel": "",
      "port": "鯛ノ浦",
      "time": "7:45",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "鯛ノ浦〜長崎",
@@ -731,7 +731,7 @@
      "vessel": "",
      "port": "長崎",
      "time": "10:00",
-     "status": "✕"
+     "status": "◯"
     },
     {
      "route": "鯛ノ浦〜長崎",
@@ -741,7 +741,7 @@
      "status": "✕"
     }
    ],
-   "captured_at": "2026-12-25 17:19"
+   "captured_at": "2026-12-25 19:37"
   },
   {
    "operator_id": "goto-ryokakusen",

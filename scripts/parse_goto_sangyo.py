@@ -39,7 +39,7 @@ def _tmm(s):
     return f"{int(h)}:{m}"
 
 
-_ANCH = re.compile(r"(本日|明日|明後日)\s*\(?\s*(\d{1,2})/(\d{1,2})\s*\)?|(?<!\d)(\d{1,2})/(\d{1,2})(?!\d)|(?<!\d)(\d{1,2})日")
+_ANCH = re.compile(r"(本日|明日|明後日|翌日)\s*\(?\s*(\d{1,2})/(\d{1,2})\s*\)?|(20\d{2})-(\d{1,2})-(\d{1,2})|(?<!\d)(\d{1,2})/(\d{1,2})(?!\d)|(?<!\d)(\d{1,2})日")
 _ENUM = re.compile(r"(鯛ノ浦|長崎)発\s*([\d:、，及びと\s]+?)(?=鯛ノ浦発|長崎発|は|を|明日|明後日|本日|$)")
 
 
@@ -62,7 +62,7 @@ def parse_captures(captures):
     universes = defaultdict(set)
     for idx, (cap_s, tgt_s, raw) in enumerate(captures):
         cd = _cap_date(cap_s)
-        txt = _norm(raw)
+        txt = _norm("\n".join(l for l in raw.splitlines() if not l.lstrip().startswith("※")))
         for port_jp, port in (("鯛ノ浦発", "鯛ノ浦"), ("長崎発", "長崎")):
             ms = list(re.finditer(port_jp + r"\s*((?:[①②③④]\s*\d{1,2}:\d{2}\s*)+)", txt))
             if ms:
@@ -77,7 +77,7 @@ def parse_captures(captures):
             events = []
             for mm in _ANCH.finditer(s):
                 if mm.group(1):
-                    rel = {"本日": 0, "明日": 1, "明後日": 2}[mm.group(1)]
+                    rel = {"本日": 0, "明日": 1, "明後日": 2, "翌日": 1}[mm.group(1)]
                     d = None
                     if mm.group(2):
                         # 「本日(11/20)」のように明示日付があればそちらを優先する。
@@ -86,14 +86,17 @@ def parse_captures(captures):
                         d = _resolve_md(cd, int(mm.group(2)), int(mm.group(3)))
                     events.append((mm.start(), "anchor", d or cd + timedelta(days=rel)))
                 elif mm.group(4):
-                    t = _resolve_md(cd, int(mm.group(4)), int(mm.group(5)))
+                    t = date(int(mm.group(4)), int(mm.group(5)), int(mm.group(6)))
+                    events.append((mm.start(), "anchor", t))
+                elif mm.group(7):
+                    t = _resolve_md(cd, int(mm.group(7)), int(mm.group(8)))
                     if t:
                         events.append((mm.start(), "anchor", t))
-                elif mm.group(6):
+                elif mm.group(9):
                     tt = None
                     for off in range(-4, 6):
                         cand = cd + timedelta(days=off)
-                        if cand.day == int(mm.group(6)):
+                        if cand.day == int(mm.group(9)):
                             tt = cand
                             break
                     if tt:
