@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 13:18",
+ "generated_at": "2026-12-25 14:19",
  "date": "2026-12-25",
  "operators": [
   {
@@ -292,7 +292,7 @@
      "vessel": "Fe",
      "port": "小値賀",
      "time": "19:45",
-     "status": "◯"
+     "status": "✕"
     },
     {
      "route": "佐世保〜上五島",
@@ -320,7 +320,10 @@
      "vessel": "Fe",
      "port": "佐世保",
      "time": "17:05",
-     "status": "◯"
+     "status": "◯",
+     "skips": [
+      "小値賀"
+     ]
     },
     {
      "route": "佐世保〜上五島",
@@ -337,11 +340,43 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-25 10:18"
+   "captured_at": "2026-12-25 14:18"
   },
   {
    "operator_id": "goto-sangyo",
-   "tomorrow": null,
+   "tomorrow": {
+    "date": "2026-12-26",
+    "services": [
+     {
+      "route": "鯛ノ浦〜長崎",
+      "vessel": "",
+      "port": "鯛ノ浦",
+      "time": "7:45",
+      "status": "✕"
+     },
+     {
+      "route": "鯛ノ浦〜長崎",
+      "vessel": "",
+      "port": "鯛ノ浦",
+      "time": "13:30",
+      "status": "✕"
+     },
+     {
+      "route": "鯛ノ浦〜長崎",
+      "vessel": "",
+      "port": "長崎",
+      "time": "10:00",
+      "status": "✕"
+     },
+     {
+      "route": "鯛ノ浦〜長崎",
+      "vessel": "",
+      "port": "長崎",
+      "time": "16:00",
+      "status": "✕"
+     }
+    ]
+   },
    "ok": true,
    "services": [
     {
@@ -373,7 +408,7 @@
      "status": "✕"
     }
    ],
-   "captured_at": "2026-12-25 09:18"
+   "captured_at": "2026-12-25 14:18"
   },
   {
    "operator_id": "goto-ryokakusen",
