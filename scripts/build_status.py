@@ -221,6 +221,17 @@ def phase2_block(operator_id, today, now):
     if data.get("date") not in (today, yesterday):
         return block
     op = (data.get("operators") or {}).get(PHASE2_KEY[operator_id]) or {}
+    if operator_id == "nomo" and not op:
+        # 野母商船は昼巡回が別ファイルに書く（朝・夕の巡回が phase2_status.json を
+        # 上書きしても消えないように。2026-12-25）
+        try:
+            with open(os.path.join(HIST, "nomo_status.json"), encoding="utf-8") as f:
+                nd = json.load(f)
+            if nd.get("date") in (today, yesterday):
+                data = nd
+                op = nd.get("operator") or {}
+        except (ValueError, OSError):
+            pass
     block.update({
         "ok": True,
         "captured_at": data.get("captured_at"),
