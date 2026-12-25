@@ -213,7 +213,7 @@ function exceptionHit(trip, S) {
     else if (ex.scope_type === 'trip_prefix') scopeOk = trip.id.startsWith(ex.scope);
     else if (ex.scope_type === 'route') scopeOk = (ex.scope === trip.route_id);
     if (!scopeOk) continue;
-    if (ex.kind === 'suspended') return ex;
+    if (ex.kind === 'suspended' || ex.kind === 'skip') return ex;
     if (ex.kind === 'weekday_suspended') {
       const wds = String(ex.weekdays || '').split(',').map((s) => s.trim()).filter((s) => s !== '').map(Number);
       if (wds.includes(S.getDay())) return ex;
@@ -272,8 +272,9 @@ function searchTrips(fromId, toId, dateStr) {
   for (const c of prioritized) {
     const ex = exceptionHit(c.trip, c.S);
     if (ex) {
+      // 欠航・抜港・運休も検索に残し、✕チップ＋グレーで示す（2026-12-25 統一）
+      c.ex = ex;
       if (ex.note && !suspendedNotes.includes(ex.note)) suspendedNotes.push(ex.note);
-      continue;
     }
     results.push(c);
   }
@@ -447,6 +448,7 @@ function findNextTripIndex(results, dateStr, now) {
   const nowMin = now.getHours() * 60 + now.getMinutes();
   for (let i = 0; i < results.length; i++) {
     if (timeToMin(results[i].fromStop.dep) <= nowMin) continue;
+    if (results[i].ex) continue;
     const st = segmentStatus(results[i], dateStr);
     if (st && (st.skip || st.status === '✕')) continue;
     return i;
@@ -532,6 +534,17 @@ function segmentStatus(c, dateStr) {
 }
 
 function todayStatusChip(c, dateStr) {
+  if (c.ex) {
+    if (c.ex.kind === 'skip') {
+      const ports = String(c.ex.weekdays || '').split(',').map((x) => x.trim());
+      if (ports.includes(c.fromStop.port_id) || ports.includes(c.toStop.port_id)) {
+        return ' <span class="svc-chip st-ng" aria-label="抜港（この港には寄港しません）">✕ 抜港</span>';
+      }
+      return ' <span class="svc-chip st-skip" aria-label="抜港（一部の港に寄りません）">抜 抜港</span>';
+    }
+    const label = (c.ex.note || '').includes('欠航') ? '欠航' : '運休';
+    return ' <span class="svc-chip st-ng" aria-label="' + label + '">✕ ' + label + '</span>';
+  }
   const st = segmentStatus(c, dateStr);
   if (!st) return '';
   if (st.skip) {
