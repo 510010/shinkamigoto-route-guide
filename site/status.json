@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 19:37",
+ "generated_at": "2026-12-25 19:50",
  "date": "2026-12-25",
  "operators": [
   {
@@ -767,6 +767,20 @@
     "found": false,
     "posted_at": null,
     "quote": "",
+    "source_url": "https://smart-goto.jp/shinkamigoto/",
+    "source_label": "SmartGOTO 新上五島町版"
+   }
+  },
+  {
+   "operator_id": "nomo",
+   "ok": true,
+   "captured_at": "2026-12-25 17:36",
+   "services": [],
+   "date": "2026-12-25",
+   "text": {
+    "found": true,
+    "posted_at": "2026-12-25 09:17",
+    "quote": "12月25日(金) 福江10:10発博多行は博多港へ直航し、青方・小値賀・宇久の各港へは止まりません。12月25日(金) 博多23:45発五島行と、12月26日(土) 福江10:10発博多行は海上時化予報のため欠航いたします。",
     "source_url": "https://smart-goto.jp/shinkamigoto/",
     "source_label": "SmartGOTO 新上五島町版"
    }

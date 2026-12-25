@@ -196,7 +196,7 @@ def goto_block(today, now):
 PHASE2_SOURCE_URL = "https://smart-goto.jp/shinkamigoto/"
 # phase2_status.json のキー → status.json の operator_id（data.json と同じ ID）。
 # 五島旅客船は data.json では goto-ryokakusen（ファイル側は ryokakusen）。
-PHASE2_KEY = {"goto-ryokakusen": "ryokakusen", "sakito": "sakito"}
+PHASE2_KEY = {"goto-ryokakusen": "ryokakusen", "sakito": "sakito", "nomo": "nomo"}
 
 
 def phase2_block(operator_id, today, now):
@@ -277,7 +277,8 @@ def main():
     today = now.strftime("%Y-%m-%d")
     blocks = [kyushu_block(today, now), goto_block(today, now),
               phase2_block("goto-ryokakusen", today, now),
-              phase2_block("sakito", today, now)]
+              phase2_block("sakito", today, now),
+              phase2_block("nomo", today, now)]
     _display_times([b for b in blocks if not b.get("fixed_time")], today)
     for b in blocks:
         b.pop("fetched_at", None)

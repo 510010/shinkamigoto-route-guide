@@ -965,7 +965,7 @@ function statusTextHtml(entry) {
     const cap = parseStampLocal(entry.captured_at);
     const when = cap ? '（' + pad2(cap.getHours()) + '時' + pad2(cap.getMinutes()) + '分確認）' : '';
     html += '<p>' + (entry.operator_id === 'sakito'
-      ? '欠航の投稿はありません' : '本日の運航に関する投稿はありません') + when + '</p>';
+      ? '欠航の投稿はありません' : entry.operator_id === 'nomo' ? '欠航の告知はありません' : '本日の運航に関する投稿はありません') + when + '</p>';
   }
   return html + '</div>';
 }
