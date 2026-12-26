@@ -1,16 +1,1 @@
-{
-  "date": "2026-12-26",
-  "captured_at": "2026-12-26 17:20",
-  "operators": {
-    "ryokakusen": {
-      "found": true,
-      "posted_at": "2026-12-25 10:45",
-      "quote": "【12月25・26日の高速船TAIYOの運航につきまして】\n\n12月25日(金)\n→海上時化のため土井浦12:30着の便まで運航後、以降の便は全便欠航いたします。\n\n12月26日(土)\n→海上時化が見込まれるため始発より全便欠航いたします。\n\nフェリーOCEANは通常運航予定です。"
-    },
-    "sakito": {
-      "found": true,
-      "posted_at": "2026-12-26 06:06",
-      "quote": "12月26日\n友住港始発便は海上時化の為、全便欠航致します。"
-    }
-  }
-}
+{"captured_at":"2026-12-27 07:29","date":"2026-12-27","operators":{"ryokakusen":{"found":false,"posted_at":null,"quote":""},"sakito":{"found":false,"posted_at":null,"quote":""}}}
