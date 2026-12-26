@@ -1,13 +1,13 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "operators": {
   "kyushu": {
-   "sig": "16778b8abd470d67ad436c0dabc58d826456bb87b0253e28f58afb7c1da59f4b",
-   "since": "2026-12-26 07:18"
+   "sig": "23714913f4597f0e9fc8e94f29751264933c515cdb776b6f498ba853230b7cc7",
+   "since": "2026-12-27 06:18"
   },
   "goto-sangyo": {
-   "sig": "a2374ab7ac1cfe888e33e70b91c3c1a99ef6e85565c573f6009e30e0b099e738",
-   "since": "2026-12-26 17:18"
+   "sig": "095dc911dbfb8d6b14f5a4afbac2a1ba637900140351251918e5e3cebdaa890e",
+   "since": "2026-12-27 06:18"
   }
  }
 }
