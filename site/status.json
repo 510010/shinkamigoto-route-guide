@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 12:18",
+ "generated_at": "2026-12-29 12:37",
  "date": "2026-12-29",
  "operators": [
   {
@@ -406,9 +406,9 @@
   {
    "operator_id": "nomo",
    "ok": true,
-   "captured_at": "2026-12-28 12:38",
+   "captured_at": "2026-12-29 12:37",
    "services": [],
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "text": {
     "found": false,
     "posted_at": null,
