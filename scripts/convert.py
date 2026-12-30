@@ -252,6 +252,8 @@ NOTICES = [
      "フェリーOCEANは12月31日と1月2日が特別ダイヤ（若松港への寄港は1日1回）、1月1日は全便運休です。高速船TAIYOは12月27・28日と1月1日が全便運休で、1月3・4日は運航します。その他の日は通常運航です。特別ダイヤは時刻表に反映済みです（九州運輸局認可済）。", "https://goto-ryokyakusen.com/%e3%80%902026%ef%bd%9e2027%e3%80%91%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%ab%e9%96%a2%e3%81%97%e3%81%be%e3%81%97%e3%81%a6%ef%bc%88%e7%94%b3%e8%ab%8b%e4%b8%ad%ef%bc%89/"),
     ("2027-01-10", "2027-02-15", "五島旅客船TAIYOは1月10日〜2月15日も日曜・月曜が全便運休します（申請中）",
      "船員不足のため、2027年1月10日〜2月15日もTAIYOの日曜・月曜は全便運休します（九州運輸局申請中）。運休日は1/10・11・17・18、2/14・15。1月3・4日は運航し、フェリーOCEANのドック期間（1月23日〜2月8日）は日曜・月曜も運航します。", "https://goto-ryokyakusen.com/%e3%80%901-10%ef%bd%9e%e3%80%91%e9%ab%98%e9%80%9f%e8%88%b9%e3%80%8ctaiyo%e3%80%8d%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%ab%e3%81%a4%e3%81%8d%e3%81%be%e3%81%97%e3%81%a6%ef%bc%88%e7%94%b3%e8%ab%8b%e4%b8%ad/"),
+    ("2027-01-01", "2027-01-01", "五島産業汽船は1月1日（元日）海上時化のため全便欠航します",
+     "1月1日（元日）は海上時化のため全便欠航します。その他の日は通常運航予定です（公式トップ「本日の運航状況」欄、2026年12月31日朝確認）。", "https://www.goto-sangyo.co.jp/"),
 ]
 write_csv("notices.csv", ["date_from", "date_to", "title", "body", "url"],
           [dict(zip(["date_from", "date_to", "title", "body", "url"], n)) for n in NOTICES])
@@ -307,6 +309,7 @@ EXCEPTIONS = [
     ("2026-11-29", "2026-12-28", "route", "ryokakusen-taiyo", "weekday_suspended", "0,1", "船員不足のため日曜・月曜運休（2026-11-29〜12-28、九州運輸局認可済）"),
     ("2027-01-10", "2027-01-18", "route", "ryokakusen-taiyo", "weekday_suspended", "0,1", "船員不足のため日曜・月曜運休（2027-01-10〜02-15、九州運輸局申請中。1/23〜2/8のOCEANドック期間中は日・月も運航のため期間を分割）"),
     ("2027-02-14", "2027-02-15", "route", "ryokakusen-taiyo", "weekday_suspended", "0,1", "船員不足のため日曜・月曜運休（2027-01-10〜02-15、九州運輸局申請中）"),
+    ("2027-01-01", "2027-01-01", "route", "goto-sangyo-tainoura-nagasaki", "suspended", "", "海上時化のため全便欠航"),
 ]
 write_csv("exceptions.csv", ["date_from", "date_to", "scope_type", "scope", "kind", "weekdays", "note"],
           [dict(zip(["date_from", "date_to", "scope_type", "scope", "kind", "weekdays", "note"], e)) for e in EXCEPTIONS])

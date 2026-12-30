@@ -48,3 +48,4 @@ date_from,date_to,scope_type,scope,kind,weekdays,note
 2026-11-29,2026-12-28,route,ryokakusen-taiyo,weekday_suspended,"0,1",船員不足のため日曜・月曜運休（2026-11-29〜12-28、九州運輸局認可済）
 2027-01-10,2027-01-18,route,ryokakusen-taiyo,weekday_suspended,"0,1",船員不足のため日曜・月曜運休（2027-01-10〜02-15、九州運輸局申請中。1/23〜2/8のOCEANドック期間中は日・月も運航のため期間を分割）
 2027-02-14,2027-02-15,route,ryokakusen-taiyo,weekday_suspended,"0,1",船員不足のため日曜・月曜運休（2027-01-10〜02-15、九州運輸局申請中）
+2027-01-01,2027-01-01,route,goto-sangyo-tainoura-nagasaki,suspended,,海上時化のため全便欠航
