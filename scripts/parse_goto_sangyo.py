@@ -146,7 +146,9 @@ def parse_captures(captures):
                 for (port, tm) in list(universes.get(gov, set())):
                     put((gov, port, tm), 2, idx, "✕", "全便欠航")
             elif sent_op and ("通常運航" in s or "運航予定" in s or "運航します" in s or "運航いたします" in s):
-                gov = cur_date
+                # 「他は通常運航予定」は直前の日付指定（例：1/1全便欠航）以外の
+                # 当日分を指す（2026-12-31）。直前の cur_date に付けない。
+                gov = cd if re.match(r"\s*(他は|それ以外は|その他の日は)", s) else cur_date
                 for (port, tm) in list(universes.get(gov, set())):
                     if (gov, port, tm) not in stmts or stmts[(gov, port, tm)][0] < 2:
                         put((gov, port, tm), 1, idx, "◯", "包括指定")
