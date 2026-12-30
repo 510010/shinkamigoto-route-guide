@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30 21:19",
- "date": "2026-12-30",
+ "generated_at": "2026-12-31 06:18",
+ "date": "2026-12-31",
  "operators": [
   {
    "operator_id": "kyushu",
@@ -337,43 +337,46 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-30 06:18"
+   "captured_at": "2026-12-31 06:18"
   },
   {
    "operator_id": "goto-sangyo",
-   "tomorrow": null,
-   "ok": true,
-   "services": [
-    {
-     "route": "鯛ノ浦〜長崎",
-     "vessel": "",
-     "port": "鯛ノ浦",
-     "time": "7:45",
-     "status": "◯"
-    },
-    {
-     "route": "鯛ノ浦〜長崎",
-     "vessel": "",
-     "port": "鯛ノ浦",
-     "time": "13:30",
-     "status": "◯"
-    },
-    {
-     "route": "鯛ノ浦〜長崎",
-     "vessel": "",
-     "port": "長崎",
-     "time": "10:00",
-     "status": "◯"
-    },
-    {
-     "route": "鯛ノ浦〜長崎",
-     "vessel": "",
-     "port": "長崎",
-     "time": "16:00",
-     "status": "◯"
-    }
-   ],
-   "captured_at": "2026-12-30 06:18"
+   "tomorrow": {
+    "date": "2027-01-01",
+    "services": [
+     {
+      "route": "鯛ノ浦〜長崎",
+      "vessel": "",
+      "port": "鯛ノ浦",
+      "time": "7:45",
+      "status": "✕"
+     },
+     {
+      "route": "鯛ノ浦〜長崎",
+      "vessel": "",
+      "port": "鯛ノ浦",
+      "time": "13:30",
+      "status": "✕"
+     },
+     {
+      "route": "鯛ノ浦〜長崎",
+      "vessel": "",
+      "port": "長崎",
+      "time": "10:00",
+      "status": "✕"
+     },
+     {
+      "route": "鯛ノ浦〜長崎",
+      "vessel": "",
+      "port": "長崎",
+      "time": "16:00",
+      "status": "✕"
+     }
+    ]
+   },
+   "ok": false,
+   "services": [],
+   "captured_at": "2026-12-31 06:18"
   },
   {
    "operator_id": "goto-ryokakusen",
