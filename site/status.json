@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 10:18",
+ "generated_at": "2026-12-31 11:19",
  "date": "2026-12-31",
  "operators": [
   {
@@ -94,8 +94,8 @@
      {
       "route": "長崎〜五島",
       "vessel": "Fe",
-      "port": "長崎",
-      "time": "8:05",
+      "port": "福江",
+      "time": "8:00",
       "status": "✕"
      },
      {
@@ -108,8 +108,36 @@
      {
       "route": "長崎〜五島",
       "vessel": "Fe",
-      "port": "奈留",
-      "time": "12:35",
+      "port": "福江",
+      "time": "16:50",
+      "status": "△"
+     },
+     {
+      "route": "長崎〜五島",
+      "vessel": "Fe",
+      "port": "長崎",
+      "time": "8:05",
+      "status": "✕"
+     },
+     {
+      "route": "長崎〜五島",
+      "vessel": "Fe",
+      "port": "長崎",
+      "time": "12:25",
+      "status": "✕"
+     },
+     {
+      "route": "長崎〜五島",
+      "vessel": "Fe",
+      "port": "長崎",
+      "time": "16:50",
+      "status": "△"
+     },
+     {
+      "route": "長崎〜五島",
+      "vessel": "Fe",
+      "port": "奈良尾",
+      "time": "9:15",
       "status": "✕"
      },
      {
@@ -117,6 +145,20 @@
       "vessel": "Fe",
       "port": "奈良尾",
       "time": "13:35",
+      "status": "✕"
+     },
+     {
+      "route": "長崎〜五島",
+      "vessel": "Fe",
+      "port": "奈良尾",
+      "time": "15:15",
+      "status": "✕"
+     },
+     {
+      "route": "長崎〜五島",
+      "vessel": "Fe",
+      "port": "奈留",
+      "time": "12:35",
       "status": "✕"
      },
      {
@@ -628,7 +670,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2026-12-31 10:18"
+   "captured_at": "2026-12-31 11:19"
   },
   {
    "operator_id": "goto-sangyo",
