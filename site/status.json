@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 12:18",
+ "generated_at": "2027-01-01 12:39",
  "date": "2027-01-01",
  "operators": [
   {
@@ -406,13 +406,13 @@
   {
    "operator_id": "nomo",
    "ok": true,
-   "captured_at": "2026-12-31 12:37",
+   "captured_at": "2027-01-01 12:37",
    "services": [],
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "text": {
     "found": true,
-    "posted_at": "2026-12-26 10:31",
-    "quote": "2026/12/31 博多23：45発五島行き下り便・2027/01/01 福江10：10発博多行き上り便は強風海上時化の為欠航",
+    "posted_at": "2027-01-01 09:32",
+    "quote": "1/1 博多23：45発五島行き下り便・1/2 福江10：10発博多行き上り便は強風海上時化の為欠航",
     "source_url": "https://smart-goto.jp/shinkamigoto/",
     "source_label": "SmartGOTO 新上五島町版"
    }
