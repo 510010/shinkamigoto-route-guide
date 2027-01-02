@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 08:18",
+ "generated_at": "2027-01-02 09:18",
  "date": "2027-01-02",
  "operators": [
   {
@@ -26,7 +26,7 @@
      "vessel": "JF",
      "port": "福江",
      "time": "13:10",
-     "status": "△"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
@@ -47,7 +47,7 @@
      "vessel": "JF",
      "port": "長崎",
      "time": "11:30",
-     "status": "△"
+     "status": "◯"
     },
     {
      "route": "長崎〜五島",
@@ -337,7 +337,7 @@
      "status": "◯"
     }
    ],
-   "captured_at": "2027-01-02 07:18"
+   "captured_at": "2027-01-02 09:18"
   },
   {
    "operator_id": "goto-sangyo",
